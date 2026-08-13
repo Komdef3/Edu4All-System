@@ -8,7 +8,8 @@ among this student population.
 EduForAll was conceived to address this gap by combining artificial intelligence with an
 accessible web interface, providing every student with study strategies specifically matched to
 their disability profile, severity level, age group, and preferred study environment.
-Objective
+
+Objectives- The objectives of this project are to:
 - Develop a personalised study strategy recommendation engine using the Random Forest ML
 algorithm.
 - Build a full-stack web application with user authentication, profile management, and a
